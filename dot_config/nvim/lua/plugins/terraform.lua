@@ -7,17 +7,18 @@ return {
     "neovim/nvim-lspconfig",
     opts = {
       servers = {
-        terraformls = {},
+        terraformls = { enabled = false },
+        tofu_ls = {},
       },
     },
   },
   {
     "mason-org/mason.nvim",
-    opts = { ensure_installed = { "tflint" } },
+    opts = { ensure_installed = { "tofu-ls", "tflint" } },
   },
   {
     "ANGkeith/telescope-terraform-doc.nvim",
-    ft = { "terraform", "hcl" },
+    ft = { "terraform", "hcl", "opentofu" },
     config = function()
       LazyVim.on_load("telescope.nvim", function()
         require("telescope").load_extension("terraform_doc")
@@ -26,7 +27,7 @@ return {
   },
   {
     "cappyzawa/telescope-terraform.nvim",
-    ft = { "terraform", "hcl" },
+    ft = { "terraform", "hcl", "opentofu" },
     config = function()
       LazyVim.on_load("telescope.nvim", function()
         require("telescope").load_extension("terraform")
