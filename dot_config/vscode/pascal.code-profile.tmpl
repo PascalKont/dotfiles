@@ -1,0 +1,164 @@
+{
+    "name": "pascal",
+    "settings": {
+        "settings": {
+            "gitlens.graph.details.location": "auto",
+            "gitlens.graph.changesColumn.enabled": true,
+            "window.customTitleBarVisibility": "windowed",
+            "workbench.colorTheme": "Gruvbox Dark Hard",
+            "editor.fontSize": 15,
+            "editor.formatOnSave": true,
+            "editor.fontFamily": "'0xProto Nerd Font'",
+            "editor.fontLigatures": true,
+            "terminal.integrated.fontFamily": "'0xProto Nerd Font'",
+            "terminal.integrated.stickyScroll.enabled": false,
+            "editor.cursorBlinking": "smooth",
+            "window.density.editorTabHeight": "compact",
+            "explorer.incrementalNaming": "smart",
+            "terminal.external.windowsExec": "C:\\\\\\\\Windows\\\\\\\\system32\\\\\\\\WindowsPowerShell\\\\\\\\v1.0\\\\\\\\powershell.exe",
+            "terminal.integrated.cursorBlinking": true,
+            "terminal.integrated.fontSize": 15,
+            "terminal.integrated.hideOnLastClosed": false,
+            "terminal.integrated.sendKeybindingsToShell": true
+        }
+    },
+{{ if eq .hosttype "windows-vdi" }}
+    "keybindings": {
+        "keybindings":"// Place your key bindings in this file to override the defaults[
+            {
+                "key": "ctrl+f",
+                "command": "-actions.find",
+                "when": "editorFocus || editorIsOpen"
+            },
+            {
+                "key": "ctrl+f",
+                "command": "-workbench.action.terminal.focusFind",
+                "when": "terminalFindFocused && terminalHasBeenCreated || terminalFindFocused && terminalProcessSupported || terminalFocusInAny && terminalHasBeenCreated || terminalFocusInAny && terminalProcessSupported"
+            },
+            {
+                "key": "ctrl+f",
+                "command": "-markdown.editor.cursorRight",
+                "when": "false"
+            }
+        ],
+        "platform": 3
+    },
+{{ end }}
+    "extensions": [
+        {
+            "identifier": {
+                "id": "jdinhlife.gruvbox",
+                "uuid": "c6d564c4-ca8c-45ba-abf6-c85f2d1468d8"
+            },
+            "displayName": "Gruvbox Theme",
+            "applicationScoped": false
+        },
+        {
+            "identifier": {
+                "id": "ms-python.debugpy",
+                "uuid": "4bd5d2c9-9d65-401a-b0b2-7498d9f17615"
+            },
+            "displayName": "Python Debugger",
+            "applicationScoped": false
+        },
+        {
+            "identifier": {
+                "id": "vscodevim.vim",
+                "uuid": "d96e79c6-8b25-4be3-8545-0e0ecefcae03"
+            },
+            "displayName": "Vim",
+            "applicationScoped": false
+        },
+        {
+            "identifier": {
+                "id": "mhutchie.git-graph",
+                "uuid": "438221f8-1107-4ccd-a6fe-f3b7fe0856b7"
+            },
+            "displayName": "Git Graph",
+            "applicationScoped": false
+        },
+        {
+            "identifier": {
+                "id": "ms-python.python",
+                "uuid": "f1f59ae4-9318-4f3c-a9b5-81b2eaa5f8a5"
+            },
+            "displayName": "Python",
+            "applicationScoped": false
+        },
+        {
+            "identifier": {
+                "id": "ms-python.vscode-pylance",
+                "uuid": "364d2426-116a-433a-a5d8-a5098dc3afbd"
+            },
+            "displayName": "Pylance",
+            "applicationScoped": false
+        },
+        {
+            "identifier": {
+                "id": "ms-python.vscode-python-envs",
+                "uuid": "b41d8e8a-b6d4-4202-8f07-7189bdda81be"
+            },
+            "displayName": "Python Environments",
+            "applicationScoped": false
+        }
+{{ if eq .hosttype "windows-vdi" }}
+        ,
+        {
+            "identifier": {
+                "id": "ms-vscode.azure-repos",
+                "uuid": "25cfa506-1433-4595-a73f-61666807126d"
+            },
+            "displayName": "Azure Repos",
+            "applicationScoped": false
+        },
+        {
+            "identifier": {
+                "id": "ms-vscode-remote.remote-ssh",
+                "uuid": "607fd052-be03-4363-b657-2bd62b83d28a"
+            },
+            "displayName": "Remote - SSH",
+            "applicationScoped": false
+        },
+        {
+            "identifier": {
+                "id": "ms-vscode-remote.remote-ssh-edit",
+                "uuid": "bfeaf631-bcff-4908-93ed-fda4ef9a0c5c"
+            },
+            "displayName": "Remote - SSH: Editing Configuration Files",
+            "applicationScoped": false
+        },
+        {
+            "identifier": {
+                "id": "ms-vscode.remote-explorer",
+                "uuid": "11858313-52cc-4e57-b3e4-d7b65281e34b"
+            },
+            "displayName": "Remote Explorer",
+            "applicationScoped": false
+        },
+        {
+            "identifier": {
+                "id": "ms-vscode.remote-repositories",
+                "uuid": "cf5142f0-3701-4992-980c-9895a750addf"
+            },
+            "displayName": "Remote Repositories",
+            "applicationScoped": false
+        },
+        {
+            "identifier": {
+                "id": "github.copilot-chat"
+            },
+            "displayName": "GitHub Copilot",
+            "disabled": true,
+            "applicationScoped": false
+        },
+        {
+            "identifier": {
+                "id": "github.remotehub",
+                "uuid": "fc7d7e85-2e58-4c1c-97a3-2172ed9a77cd"
+            },
+            "displayName": "GitHub Repositories",
+            "applicationScoped": false
+        }
+{{ end }}
+    ]
+}
