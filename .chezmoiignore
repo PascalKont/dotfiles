@@ -58,6 +58,11 @@
 {{- end }}
 .config/nvim/lua/plugins/example.lua
 
+{{- if (and (ne .chezmoi.os "windows") ) }}
+Code
+{{- end }}
+
+
 {{- /* 
       This one is not flipped, if hosttype = external-work, then exclude the dirs
 */ -}}

@@ -1,0 +1,32 @@
+{
+  "dev.containers.dockerComposePath": "podman-compose",
+  "dev.containers.dockerPath": "podman",
+  "editor.cursorBlinking": "smooth",
+{{- if eq .hosttype "windows-vdi" }}
+  "editor.fontSize": 15,
+{{ end }}
+  "editor.formatOnSave": true,
+  "editor.fontFamily": "'0xProto Nerd Font'",
+  "editor.fontLigatures": true,
+  "explorer.incrementalNaming": "smart",
+  "gitlens.graph.details.location": "auto",
+  "gitlens.graph.changesColumn.enabled": true,
+  "redhat.telemetry.enabled": false,
+  "security.promptForLocalFileProtocolHandling": false,
+  "security.workspace.trust.untrustedFiles": "open",
+  "terminal.integrated.fontFamily": "'0xProto Nerd Font'",
+  "terminal.integrated.stickyScroll.enabled": false,
+  "terminal.external.windowsExec": "C:\\\\\\\\Windows\\\\\\\\system32\\\\\\\\WindowsPowerShell\\\\\\\\v1.0\\\\\\\\powershell.exe",
+  "terminal.integrated.cursorBlinking": true,
+{{- if eq .hosttype "windows-vdi" }}
+  "terminal.integrated.fontSize": 15,
+{{ end }}
+  "terminal.integrated.hideOnLastClosed": false,
+  "terminal.integrated.sendKeybindingsToShell": true,
+  "window.density.editorTabHeight": "compact",
+  "window.customTitleBarVisibility": "windowed",
+{{ if eq .chezmoi.os "darwin" }}
+{{- joinPath .chezmoi.sourceDir "dot_config/Code/User/encrypted_darwin_settings.json.tmpl" | include | decrypt -}}
+{{ end }}
+  "workbench.colorTheme": "Gruvbox Dark Hard"
+}
