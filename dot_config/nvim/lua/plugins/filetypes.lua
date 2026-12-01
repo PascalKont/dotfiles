@@ -16,6 +16,8 @@ return {
       [".*pipeline%-templates%/templates/.*%.yaml"] = "yaml.gitlab",
       [".*pipeline%/templates/.*%.yml"] = "yaml.gitlab",
       [".*pipeline%/templates/.*%.yaml"] = "yaml.gitlab",
+      [".*templates%/.*%.yml"] = "yaml.gitlab",
+      [".*templates%/.*%.yaml"] = "yaml.gitlab",
       [".*%.yml"] = "yaml.ansible",
       [".*%.yaml"] = "yaml.ansible",
       [".*%.j2"] = "jinja",
