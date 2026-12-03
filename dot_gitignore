@@ -1,3 +1,5 @@
 **/.conform*
 
 **/.claude/settings.local.json
+
+.oci
